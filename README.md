@@ -13,7 +13,7 @@ The repository covers probabilistic state-space modeling, dynamical systems and 
 | [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, and model selection | To be curated |
 | [Learning Resources](#learning-resources) | Textbooks, courses, tutorials, and worked examples | [Available](docs/learning-resources.md) |
 | [Software and Implementations](#software-and-implementations) | Libraries, reference implementations, and computational tools | [Available](docs/software-and-implementations.md) |
-| [Datasets and Benchmarks](#datasets-and-benchmarks) | Datasets, evaluation tasks, metrics, and benchmark suites | To be curated |
+| [Datasets and Benchmarks](#datasets-and-benchmarks) | Datasets, evaluation tasks, metrics, and benchmark suites | [Available](docs/datasets-and-benchmarks.md) |
 
 Research papers and surveys are organized within the section matching their topic. Application areas are described within the relevant entries.
 
@@ -88,8 +88,18 @@ Use the [task-based selection guide](docs/software-and-implementations.md#start-
 
 ## Datasets and Benchmarks
 
-Datasets, evaluation tasks, metrics, and benchmark suites for state estimation, system identification, forecasting, sequence modeling, and learned dynamics.
+**[Browse the datasets and benchmarks collection](docs/datasets-and-benchmarks.md)**
 
-*To be curated.*
+38 annotated resources organized by evaluation task:
 
+- [Synthetic State Estimation and Data Assimilation](docs/datasets-and-benchmarks.md#synthetic-state-estimation-and-data-assimilation)
+- [System Identification and Scientific Dynamics](docs/datasets-and-benchmarks.md#system-identification-and-scientific-dynamics)
+- [Tracking and Localization](docs/datasets-and-benchmarks.md#tracking-and-localization)
+- [Neural and Behavioral Dynamics](docs/datasets-and-benchmarks.md#neural-and-behavioral-dynamics)
+- [Irregular Time Series and Missing Data](docs/datasets-and-benchmarks.md#irregular-time-series-and-missing-data)
+- [Time-Series Forecasting](docs/datasets-and-benchmarks.md#time-series-forecasting)
+- [Change Points and Anomaly Detection](docs/datasets-and-benchmarks.md#change-points-and-anomaly-detection)
+- [Long-Range and General Sequence Modeling](docs/datasets-and-benchmarks.md#long-range-and-general-sequence-modeling)
+- [Control and World Models](docs/datasets-and-benchmarks.md#control-and-world-models)
 
+Use the [task-based selection guide](docs/datasets-and-benchmarks.md#start-here) to choose resources, the [metric guide](docs/datasets-and-benchmarks.md#evaluation-metrics) to define what to measure, and the [suggested evaluation packs](docs/datasets-and-benchmarks.md#suggested-evaluation-packs) to assemble a compact study. Entries distinguish datasets, fixed benchmark protocols, and simulators, with official links and notes on splits, access, and comparison limits.
