@@ -9,7 +9,7 @@ The repository covers probabilistic state-space modeling, dynamical systems and 
 | Section | Scope | Status |
 | --- | --- | --- |
 | [Fundamentals and Taxonomy](#fundamentals-and-taxonomy) | Core concepts, terminology, and relationships between state-space modeling traditions | [Available](docs/fundamentals-and-taxonomy.md) |
-| [Models](#models) | Model families and representative research papers | [Initial selection](docs/models.md) |
+| [Models](#models) | Model families and representative research papers | [Available](docs/models.md) |
 | [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, and model selection | To be curated |
 | [Learning Resources](#learning-resources) | Textbooks, courses, tutorials, and worked examples | [Available](docs/learning-resources.md) |
 | [Software and Implementations](#software-and-implementations) | Libraries, reference implementations, and computational tools | [Available](docs/software-and-implementations.md) |
@@ -36,9 +36,20 @@ Use [Start Here](docs/fundamentals-and-taxonomy.md#start-here) to navigate by qu
 
 **[Browse model families and papers](docs/models.md)**
 
-Models organized by their assumptions and structure, including discrete-state, linear Gaussian, nonlinear, switching, hierarchical, continuous-time, and neural models.
+52 annotated model and research entries organized into ten groups:
 
-Initial entries cover PlaNet, Dreamer, S5, and Mamba. Broader model-family coverage remains to be curated.
+- [Discrete-State Models](docs/models.md#discrete-state-models)
+- [Linear and Structural Models](docs/models.md#linear-and-structural-models)
+- [Nonlinear and Non-Gaussian Models](docs/models.md#nonlinear-and-non-gaussian-models)
+- [Switching and Hybrid Models](docs/models.md#switching-and-hybrid-models)
+- [Factorial, Hierarchical, and Nonparametric Models](docs/models.md#factorial-hierarchical-and-nonparametric-models)
+- [Gaussian-Process State-Space Models](docs/models.md#gaussian-process-state-space-models)
+- [Continuous-Time Models](docs/models.md#continuous-time-models)
+- [Deep Probabilistic Models](docs/models.md#deep-probabilistic-models)
+- [Action-Conditioned World Models](docs/models.md#action-conditioned-world-models)
+- [Structured and Selective SSMs](docs/models.md#structured-and-selective-ssms)
+
+Use the [task-based starting guide](docs/models.md#start-here) to find a model, the [comparison and composition guide](docs/models.md#comparison-and-composition-guide) to distinguish overlapping design choices, or the [related-model notes](docs/models.md#related-models-and-boundaries) for GPFA, Koopman models, neural CDEs, LRU, and world models beyond RSSMs. Entries explain model structure and use, connect to tutorials and implementations, and identify representative primary sources.
 
 ## Inference and Learning
 
@@ -80,4 +91,5 @@ Use the [task-based selection guide](docs/software-and-implementations.md#start-
 Datasets, evaluation tasks, metrics, and benchmark suites for state estimation, system identification, forecasting, sequence modeling, and learned dynamics.
 
 *To be curated.*
+
 
