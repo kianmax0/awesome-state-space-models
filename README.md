@@ -8,7 +8,7 @@ The repository covers probabilistic state-space modeling, dynamical systems and 
 
 | Section | Scope | Status |
 | --- | --- | --- |
-| [Fundamentals and Taxonomy](#fundamentals-and-taxonomy) | Core concepts, terminology, and relationships between state-space modeling traditions | To be curated |
+| [Fundamentals and Taxonomy](#fundamentals-and-taxonomy) | Core concepts, terminology, and relationships between state-space modeling traditions | [Available](docs/fundamentals-and-taxonomy.md) |
 | [Models](#models) | Model families and representative research papers | [Initial selection](docs/models.md) |
 | [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, and model selection | To be curated |
 | [Learning Resources](#learning-resources) | Textbooks, courses, tutorials, and worked examples | [Available](docs/learning-resources.md) |
@@ -19,9 +19,18 @@ Research papers and surveys are organized within the section matching their topi
 
 ## Fundamentals and Taxonomy
 
-Core concepts such as states, observations, inputs, and latent variables; connections between probabilistic SSMs, dynamical systems and control, and neural sequence models. Classification axes include discrete or continuous states and time, linear or nonlinear dynamics, and deterministic or stochastic formulations.
+**[Browse the foundations and taxonomy guide](docs/fundamentals-and-taxonomy.md)**
 
-*To be curated.*
+Definitions, equations, and comparison tables connecting probabilistic SSMs, dynamical systems and control, and neural sequence models:
+
+- [Shared Language and Notation](docs/fundamentals-and-taxonomy.md#shared-language-and-notation) and [Three Uses of State-Space Models](docs/fundamentals-and-taxonomy.md#three-uses-of-state-space-models)
+- [Core Equations and Assumptions](docs/fundamentals-and-taxonomy.md#core-equations-and-assumptions), with a position-velocity tracking example
+- [Core Tasks](docs/fundamentals-and-taxonomy.md#core-tasks): filtering, prediction, smoothing, decoding, learning, and control
+- [Taxonomy Axes](docs/fundamentals-and-taxonomy.md#taxonomy-axes) and [Representative Model Map](docs/fundamentals-and-taxonomy.md#representative-model-map)
+- [System Properties](docs/fundamentals-and-taxonomy.md#system-properties): observability, reachability, stability, and identifiability
+- [Continuous Time, Recurrence, and Convolution](docs/fundamentals-and-taxonomy.md#continuous-time-recurrence-and-convolution) and [Connections and Common Confusions](docs/fundamentals-and-taxonomy.md#connections-and-common-confusions)
+
+Use [Start Here](docs/fundamentals-and-taxonomy.md#start-here) to navigate by question or [Foundational Reading](docs/fundamentals-and-taxonomy.md#foundational-reading) to find supporting textbooks, lecture notes, and primary papers.
 
 ## Models
 
