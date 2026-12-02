@@ -10,7 +10,7 @@ The repository covers probabilistic state-space modeling, dynamical systems and 
 | --- | --- | --- |
 | [Fundamentals and Taxonomy](#fundamentals-and-taxonomy) | Core concepts, terminology, and relationships between state-space modeling traditions | [Available](docs/fundamentals-and-taxonomy.md) |
 | [Models](#models) | Model families and representative research papers | [Available](docs/models.md) |
-| [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, and model selection | To be curated |
+| [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, system identification, and model selection | [Available](docs/inference-and-learning.md) |
 | [Learning Resources](#learning-resources) | Textbooks, courses, tutorials, and worked examples | [Available](docs/learning-resources.md) |
 | [Software and Implementations](#software-and-implementations) | Libraries, reference implementations, and computational tools | [Available](docs/software-and-implementations.md) |
 | [Datasets and Benchmarks](#datasets-and-benchmarks) | Datasets, evaluation tasks, metrics, and benchmark suites | [Available](docs/datasets-and-benchmarks.md) |
@@ -53,9 +53,22 @@ Use the [task-based starting guide](docs/models.md#start-here) to find a model, 
 
 ## Inference and Learning
 
-Methods for inferring latent states and learning models: filtering, smoothing, decoding, parameter estimation, Bayesian inference, and model selection.
+**[Browse the inference and learning guide](docs/inference-and-learning.md)**
 
-*To be curated.*
+Annotated methods organized by inference target and learning approach:
+
+- [Exact Filtering, Smoothing, and Decoding](docs/inference-and-learning.md#exact-filtering-smoothing-and-decoding)
+- [Gaussian and Ensemble Approximations](docs/inference-and-learning.md#gaussian-and-ensemble-approximations)
+- [Sequential Monte Carlo](docs/inference-and-learning.md#sequential-monte-carlo)
+- [Variational Inference and Message Passing](docs/inference-and-learning.md#variational-inference-and-message-passing)
+- [Maximum Likelihood and EM](docs/inference-and-learning.md#maximum-likelihood-and-em)
+- [Bayesian Parameter Inference](docs/inference-and-learning.md#bayesian-parameter-inference)
+- [System Identification](docs/inference-and-learning.md#system-identification)
+- [Deep Probabilistic Model Training](docs/inference-and-learning.md#deep-probabilistic-model-training)
+- [Structured and Selective SSM Training](docs/inference-and-learning.md#structured-and-selective-ssm-training)
+- [Model Selection and Diagnostics](docs/inference-and-learning.md#model-selection-and-diagnostics)
+
+Use the [task-based selection guide](docs/inference-and-learning.md#start-here) to choose a method, the [target and objective map](docs/inference-and-learning.md#targets-objectives-and-guarantees) to distinguish state inference from parameter or neural-network training, and the [suggested method comparisons](docs/inference-and-learning.md#suggested-method-comparisons) to design an evaluation. Entries identify assumptions, approximation boundaries, primary references, and related implementations, with additional guidance on [streaming, continuous-time, and parallel computation](docs/inference-and-learning.md#online-continuous-time-and-computational-considerations).
 
 ## Learning Resources
 
@@ -103,3 +116,4 @@ Use the [task-based selection guide](docs/software-and-implementations.md#start-
 - [Control and World Models](docs/datasets-and-benchmarks.md#control-and-world-models)
 
 Use the [task-based selection guide](docs/datasets-and-benchmarks.md#start-here) to choose resources, the [metric guide](docs/datasets-and-benchmarks.md#evaluation-metrics) to define what to measure, and the [suggested evaluation packs](docs/datasets-and-benchmarks.md#suggested-evaluation-packs) to assemble a compact study. Entries distinguish datasets, fixed benchmark protocols, and simulators, with official links and notes on splits, access, and comparison limits.
+
