@@ -12,7 +12,7 @@ The repository covers probabilistic state-space modeling, dynamical systems and 
 | [Models](#models) | Model families and representative research papers | [Initial selection](docs/models.md) |
 | [Inference and Learning](#inference-and-learning) | State estimation, parameter learning, and model selection | To be curated |
 | [Learning Resources](#learning-resources) | Textbooks, courses, tutorials, and worked examples | [Available](docs/learning-resources.md) |
-| [Software and Implementations](#software-and-implementations) | Libraries, reference implementations, and computational tools | To be curated |
+| [Software and Implementations](#software-and-implementations) | Libraries, reference implementations, and computational tools | [Available](docs/software-and-implementations.md) |
 | [Datasets and Benchmarks](#datasets-and-benchmarks) | Datasets, evaluation tasks, metrics, and benchmark suites | To be curated |
 
 Research papers and surveys are organized within the section matching their topic. Application areas are described within the relevant entries.
@@ -52,12 +52,23 @@ Use the [Start Here guide](docs/learning-resources.md#start-here) for a first re
 
 ## Software and Implementations
 
-Libraries, reference implementations, and computational tools for working with SSMs, organized by supported models, methods, and computational frameworks.
+**[Browse the software and implementation collection](docs/software-and-implementations.md)**
 
-*To be curated.*
+36 annotated entries organized by their main purpose:
+
+- [Probabilistic and Statistical SSM Libraries](docs/software-and-implementations.md#probabilistic-and-statistical-ssm-libraries)
+- [HMMs and Switching Dynamics](docs/software-and-implementations.md#hmms-and-switching-dynamics)
+- [Filtering, Tracking, and Sequential Monte Carlo](docs/software-and-implementations.md#filtering-tracking-and-sequential-monte-carlo)
+- [Control and System Identification](docs/software-and-implementations.md#control-and-system-identification)
+- [Deep Latent Dynamics and World Models](docs/software-and-implementations.md#deep-latent-dynamics-and-world-models)
+- [Structured and Selective Sequence Models](docs/software-and-implementations.md#structured-and-selective-sequence-models)
+- [Probabilistic Programming Backends](docs/software-and-implementations.md#probabilistic-programming-backends)
+
+Use the [task-based selection guide](docs/software-and-implementations.md#start-here) to choose an entry point or the [framework index](docs/software-and-implementations.md#framework-index) to browse by Python, PyTorch, JAX, TensorFlow, R, Julia, Stan, or MATLAB. Each entry describes its model and method coverage, software type, computational stack, and practical limitations, with official source links.
 
 ## Datasets and Benchmarks
 
 Datasets, evaluation tasks, metrics, and benchmark suites for state estimation, system identification, forecasting, sequence modeling, and learned dynamics.
 
 *To be curated.*
+
