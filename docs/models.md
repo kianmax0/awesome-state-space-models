@@ -1,8 +1,10 @@
-# Papers and Surveys
+# Models
 
 [Back to Awesome State Space Models](../README.md)
 
-An initial selection of foundational research papers referenced by the [learning guide](learning-resources.md). Each paper has one canonical entry here; explanatory tutorials and worked lessons are cataloged in Learning Resources.
+Model families and representative research papers. This initial selection covers RSSM-based world models and structured or selective SSMs; broader model-family coverage remains to be curated.
+
+Each paper has one canonical entry here. The [learning guide](learning-resources.md) links to these entries from its suggested paths; resources whose primary purpose is teaching are cataloged in Learning Resources.
 
 ## Contents
 
@@ -29,7 +31,7 @@ An initial selection of foundational research papers referenced by the [learning
 
 - **[Mamba: Linear-Time Sequence Modeling with Selective State Spaces][mamba]** — Albert Gu and Tri Dao, 2023 preprint. `Foundational paper and implementation · Advanced · Free`. Learn why input-dependent selection changes the state-space computation and motivates a hardware-aware recurrent scan. Focus on the selective mechanism and architecture after understanding the time-invariant S4 case. [Official code][mamba-code].
 
-*Source links and descriptions reviewed: 2026-12-02. This is an initial selection; broader paper and survey coverage remains to be curated.*
+*Source links and descriptions reviewed: 2026-12-02. This is an initial selection; broader model-family coverage remains to be curated.*
 
 [planet]: https://danijar.com/project/planet/
 [dreamer]: https://danijar.com/project/dreamer/

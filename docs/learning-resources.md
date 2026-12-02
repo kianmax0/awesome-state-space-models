@@ -4,7 +4,7 @@
 
 Textbooks, courses, explanatory tutorials, and worked examples for learning state-space models. The catalog is organized by resource format; topic labels describe what each resource covers.
 
-Each resource has one full entry. The entry points and learning paths link to those entries, including relevant papers in [Papers and Surveys](papers-and-surveys.md).
+Each resource has one full entry. The entry points and learning paths link to those entries, including relevant papers in [Models](models.md).
 
 ## Contents
 
@@ -372,8 +372,8 @@ These optional sequences connect resources across the catalog. Choose the steps 
 | Statistical time series and forecasting | [Forecasting: Principles and Practice](#fpp3) → [Durbin and Koopman](#durbin-koopman) → [statsmodels custom SSMs](#statsmodels-custom); [Dynamic Linear Models with R](#dlm-r) adds a Bayesian route. |
 | Neural and behavioral dynamics | [Neuromatch linear systems](#nma-linear) → [STATS 305C](#stats305c) → [neural-data course](#ml4nd) → [LDS](#ssm-lds) → [SLDS](#ssm-slds) → [rSLDS](#ssm-rslds) |
 | Inference and learning research | [Murphy](#pml-advanced) → [EM for LDS](#em-lds) → [particle filtering tutorial](#smc-tutorial) → [Elements of SMC](#smc-elements) → [particle methods for parameter learning](#particle-learning); compare with [Dynamax HMC](#dynamax-hmc). |
-| Deep latent dynamics and agents | [Pyro DMM](#pyro-dmm) + [DVAE tutorial](#dvae) → [World Models](#world-models) → [PlaNet](papers-and-surveys.md#planet) → [Dreamer](papers-and-surveys.md#dreamer) |
-| Structured and selective sequence models | [EE263](#ee263) as needed → [HiPPO](#hippo) → [S4 series](#s4-blog) → [Annotated S4](#annotated-s4) → [S5](papers-and-surveys.md#s5) → [Mamba](papers-and-surveys.md#mamba); [Mamba: The Hard Way](#mamba-hard) develops the GPU scan implementation. |
+| Deep latent dynamics and agents | [Pyro DMM](#pyro-dmm) + [DVAE tutorial](#dvae) → [World Models](#world-models) → [PlaNet](models.md#planet) → [Dreamer](models.md#dreamer) |
+| Structured and selective sequence models | [EE263](#ee263) as needed → [HiPPO](#hippo) → [S4 series](#s4-blog) → [Annotated S4](#annotated-s4) → [S5](models.md#s5) → [Mamba](models.md#mamba); [Mamba: The Hard Way](#mamba-hard) develops the GPU scan implementation. |
 | Control and system identification | [Feedback Systems](#feedback) → [EE263](#ee263) → [Ljung](#ljung) → [Applied SDEs](#sde-book) |
 
 </details>
@@ -383,7 +383,7 @@ These optional sequences connect resources across the catalog. Choose the steps 
 - Assign each resource to its primary educational format. An interactive book stays in Books; a course reader stays in Courses; a code-centered walkthrough belongs in Hands-on Tutorials.
 - Use topic labels to describe coverage across categories. Keep one full entry per resource and link back to it from recommendations.
 - Keep companion code and videos with the parent resource. List a notebook separately when it offers a distinct worked lesson.
-- Include substantial educational articles and tutorial reviews here. Maintain paper/project entries whose main purpose is presenting a research contribution in [Papers and Surveys](papers-and-surveys.md), and reference them from learning paths.
+- Include substantial educational articles and tutorial reviews here, based on their primary teaching purpose. Place research contributions about models in [Models](models.md) and those about estimation or training in [Inference and Learning](../README.md#inference-and-learning); reference relevant entries from learning paths.
 - Prefer author, university, publisher, or official project links. State the format, difficulty, and access conditions accurately.
 
 *Links and resource descriptions last reviewed: 2026-12-02. This review covers the reading material and published examples; it does not certify execution of every notebook in a current environment.*
